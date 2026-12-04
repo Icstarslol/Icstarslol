@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="364" viewBox="0 0 850 364" role="img" aria-label="icstarslol terminal neofetch card">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', monospace; }
+  </style>
+
+  
+  <rect x="0.5" y="0.5" width="849" height="363" rx="12" fill="#0d1117" stroke="#30363d" />
+  <path d="M1 12 Q1 1 12 1 L838 1 Q849 1 849 12 L849 36 L1 36 Z" fill="#161b22" />
+  <line x1="1" y1="36" x2="849" y2="36" stroke="#30363d" />
+
+  
+  <circle cx="22" cy="18" r="5.5" fill="#f85149" opacity="0.85" />
+  <circle cx="40" cy="18" r="5.5" fill="#d29922" opacity="0.85" />
+  <circle cx="58" cy="18" r="5.5" fill="#3fb950" opacity="0.85" />
+  <text x="425" y="22" text-anchor="middle" class="mono" font-size="12" fill="#8b949e">icstarslol@nonroot: ~ — zsh</text>
+
+  
+  <text x="24" y="64" class="mono" font-size="13" fill="#e6edf3" xml:space="preserve"><tspan fill="#3fb950">$</tspan> <tspan fill="#79c0ff">kubectl</tspan> get pod icstarslol <tspan fill="#8b949e">-o yaml</tspan></text>
+
+  
+  <g stroke-linejoin="round">
+    <polygon points="135,100 184,128 135,156 86,128" fill="#161b22" stroke="#58a6ff" stroke-width="1.5" />
+    <polygon points="86,128 135,156 135,212 86,184" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+    <polygon points="184,128 135,156 135,212 184,184" fill="#161b22" stroke="#58a6ff" stroke-opacity="0.65" stroke-width="1.5" />
+
+    
+    <polygon points="135,134 156,146 135,158 114,146" fill="#1f6feb" fill-opacity="0.25" stroke="#3fb950" stroke-width="1.2" />
+    <polygon points="114,146 135,158 135,182 114,170" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.6" stroke-width="1.2" />
+    <polygon points="156,146 135,158 135,182 156,170" fill="#238636" fill-opacity="0.2" stroke="#3fb950" stroke-width="1.2" />
+  </g>
+
+  <circle cx="67" cy="241" r="4" fill="#3fb950" />
+  <text x="79" y="245" class="mono" font-size="12" fill="#e6edf3">Running <tspan fill="#8b949e">(1/1 Ready)</tspan></text>
+  <text x="135" y="267" text-anchor="middle" class="mono" font-size="11" fill="#8b949e">PSS: restricted // uid 10001</text>
+
+  
+  <g transform="translate(50, 290)">
+    <rect x="0" y="0" width="16" height="16" rx="3" fill="#21262d" />
+    <rect x="22" y="0" width="16" height="16" rx="3" fill="#f85149" />
+    <rect x="44" y="0" width="16" height="16" rx="3" fill="#3fb950" />
+    <rect x="66" y="0" width="16" height="16" rx="3" fill="#d29922" />
+    <rect x="88" y="0" width="16" height="16" rx="3" fill="#58a6ff" />
+    <rect x="110" y="0" width="16" height="16" rx="3" fill="#bc8cff" />
+    <rect x="132" y="0" width="16" height="16" rx="3" fill="#39c5cf" />
+    <rect x="154" y="0" width="16" height="16" rx="3" fill="#e6edf3" />
+  </g>
+
+  
+  <line x1="274" y1="84" x2="274" y2="338" stroke="#21262d" />
+
+  
+  <g class="mono" font-size="13" xml:space="preserve">
+    <text x="298" y="102" font-weight="700" fill="#58a6ff">icstarslol<tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">nonroot</tspan></text>
+    <text x="298" y="118" fill="#30363d">─────────────────────────────────────────────</text>
+    <text x="298" y="138" fill="#79c0ff">apiVersion:<tspan fill="#e6edf3"> v1</tspan></text>
+    <text x="298" y="158" fill="#79c0ff">kind:<tspan fill="#e6edf3">       Pod</tspan></text>
+    <text x="298" y="178" fill="#79c0ff">metadata:</text>
+    <text x="298" y="198" fill="#79c0ff">  name:<tspan fill="#e6edf3">     icstarslol</tspan></text>
+    <text x="298" y="218" fill="#79c0ff">  region:<tspan fill="#e6edf3">   ap-southeast-1</tspan></text>
+    <text x="298" y="238" fill="#79c0ff">spec:</text>
+    <text x="298" y="258" fill="#79c0ff">  domains:<tspan fill="#bc8cff">  [cloud-sec, secops, k8s, offsec]</tspan></text>
+    <text x="298" y="278" fill="#79c0ff">  interests:</text>
+    <text x="298" y="298" fill="#8b949e">    build:<tspan fill="#a5d6ff">  [🧪 cyber-ranges, 🏠 self-hosting, ☁️ nutanix]</tspan></text>
+    <text x="298" y="318" fill="#8b949e">    break:<tspan fill="#d29922">  [🚩 ctfs, 🔍 forensics, 🔬 reverse-eng]</tspan></text>
+    <text x="298" y="338" fill="#79c0ff">  tooling:<tspan fill="#3fb950">  [linux, openshift, ansible, splunk]</tspan></text>
+  </g>
+</svg>

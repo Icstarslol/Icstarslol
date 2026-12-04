@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="170" viewBox="0 0 850 170" role="img" aria-label="icstarslol banner">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363d" opacity="0.6" />
+    </pattern>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .cursor { animation: blink 1.1s steps(1, end) infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+
+  <rect width="850" height="170" rx="12" fill="#0d1117" />
+  <rect width="850" height="170" rx="12" fill="url(#dots)" />
+
+  <text x="44" y="50" class="mono" font-size="11" letter-spacing="2" fill="#8b949e">POD SECURITY STANDARD // RESTRICTED</text>
+
+  <text x="44" y="98" class="mono" font-size="40" font-weight="700" fill="#e6edf3">icstarslol<tspan class="cursor" fill="#58a6ff">_</tspan></text>
+
+  <text x="44" y="132" class="mono" font-size="12" fill="#8b949e" xml:space="preserve"><tspan fill="#3fb950">$</tspan> securityContext: { <tspan fill="#79c0ff">seccompProfile</tspan>: <tspan fill="#d29922">RuntimeDefault</tspan>, <tspan fill="#79c0ff">allowPrivilegeEscalation</tspan>: <tspan fill="#f85149">false</tspan> }</text>
+
+  
+  <g stroke-linejoin="round" stroke-width="1.5">
+    <polygon points="755,34 793,56 755,78 717,56" fill="#161b22" stroke="#58a6ff" />
+    <polygon points="717,56 755,78 755,122 717,100" fill="#0d1117" stroke="#30363d" />
+    <polygon points="793,56 755,78 755,122 793,100" fill="#161b22" stroke="#58a6ff" stroke-opacity="0.7" />
+    <polyline points="717,56 755,78 793,56" fill="none" stroke="#58a6ff" />
+    <line x1="755" y1="78" x2="755" y2="122" stroke="#58a6ff" stroke-opacity="0.7" />
+  </g>
+  <text x="755" y="144" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1" fill="#8b949e">UID 10001</text>
+</svg>
